@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KitVault - Football Shirts</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)),
+                  url('https://images.unsplash.com/photo-1508098682722-e99c643e7f0b');
+      background-size: cover;
+      background-attachment: fixed;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      background: rgba(0,0,0,0.9);
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      color: #00ff99;
+    }
+
+    nav a {
+      margin: 0 10px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .hero {
+      height: 70vh;
+      background: url('https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .products {
+      padding: 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .product {
+      background: rgba(0,0,0,0.7);
+      padding: 15px;
+      border-radius: 12px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,255,153,0.2);
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    button {
+      background: #00ff99;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #00cc77;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.9);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>KitVault</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">About</a>
+    <a href="#">Cart</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Authentic Football Shirts</h2>
+</section>
+
+<section class="products">
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519">
+    <h3>Arsenal 23/24 Home</h3>
+    <p>£65</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e">
+    <h3>Barcelona 2010 Retro</h3>
+    <p>£80</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1620207418302-439b387441b0">
+    <h3>Man United 1999</h3>
+    <p>£90</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018">
+    <h3>PSG 22/23 Away</h3>
+    <p>£70</p>
+    <button>Add to Cart</button>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 KitVault. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
